@@ -1,5 +1,7 @@
 # CS2 skin changer
 
+This is a tutorial only. No file you can load in game is included. The method is not complete, and it is not a perfect description of every case.
+
 The game already owns every finish. The changer only tells it which paint kit to build, then asks it to rebuild the weapon.
 
 ## Where the skins come from
